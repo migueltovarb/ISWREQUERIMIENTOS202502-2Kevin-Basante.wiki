@@ -1,4 +1,4 @@
-Proyecto entrada edificios.
+Proyecto entrada Aplicación para gestionar gastos personales.
 
 Elaborado por: Kevin Basante
-Programa ing de software 
+Programa Ing de software
