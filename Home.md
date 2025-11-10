@@ -52,4 +52,5 @@ Kevin Armando Basante Lucano
 **Información del Curso**
 
 **Materia:** Ingeniería de Requisitos
+
 **Período Académico:** 2025-2
