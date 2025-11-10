@@ -14,8 +14,6 @@ Este proyecto consiste en el desarrollo de una aplicación web para la gestión 
 
 •	Configurar alertas y notificaciones personalizadas
 
-•	Generar reportes periódicos en formato PDF
-
 •	Sincronizar datos entre múltiples dispositivos
 
 •	Gestionar múltiples cuentas y monedas
