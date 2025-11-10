@@ -34,8 +34,6 @@ ________________________________________
 
 •	Sistema de alertas para presupuestos y metas de ahorro
 
-•	Generación de reportes detallados en PDF
-
 •	Sincronización multiplataforma en tiempo real
 
 •	Configuración personalizada de preferencias y notificaciones
