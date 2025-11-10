@@ -1,10 +1,9 @@
 ## Sistema de control de gastos personales 
 
 **Descripción del Proyecto**
-
 Este proyecto consiste en el desarrollo de una aplicación web para la gestión integral de finanzas personales, diseñada para facilitar el control y análisis de los ingresos y egresos de usuarios individuales.
-El sistema permite:
 
+El sistema permite:
 •	Registrar y categorizar transacciones financieras (ingresos y gastos)
 •	Establecer y monitorear presupuestos por categorías
 •	Visualizar reportes gráficos del comportamiento financiero
