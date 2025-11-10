@@ -7,13 +7,20 @@ Este proyecto consiste en el desarrollo de una aplicación web para la gestión 
 El sistema permite:
 
 •	Registrar y categorizar transacciones financieras (ingresos y gastos)
+
 •	Establecer y monitorear presupuestos por categorías
+
 •	Visualizar reportes gráficos del comportamiento financiero
+
 •	Configurar alertas y notificaciones personalizadas
+
 •	Generar reportes periódicos en formato PDF
+
 •	Sincronizar datos entre múltiples dispositivos
+
 •	Gestionar múltiples cuentas y monedas
-La aplicación garantiza operación 24/7, interfaz intuitiva y respuesta en tiempo real, promoviendo una gestión financiera organizada y consciente.
+
+La aplicación garantiza operación 24/7 siempre que se permita, interfaz intuitiva y respuesta en tiempo real, promoviendo una gestión financiera organizada y consciente.
 ________________________________________
 **Objetivo General**
 
@@ -22,12 +29,19 @@ ________________________________________
 **Funcionalidades Principales**
 
 •	Registro y categorización de transacciones financieras
+
 •	Gestión y seguimiento de presupuestos por categorías
+
 •	Dashboard interactivo con visualización de datos financieros
+
 •	Sistema de alertas para presupuestos y metas de ahorro
+
 •	Generación de reportes detallados en PDF
+
 •	Sincronización multiplataforma en tiempo real
+
 •	Configuración personalizada de preferencias y notificaciones
+
 •	Autenticación segura y cifrado de datos sensibles
 ________________________________________
 **Documentación del Proyecto (SRS)**
