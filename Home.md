@@ -47,6 +47,7 @@ ________________________________________
 La documentación formal del sistema, incluyendo la Especificación de Requisitos de Software (SRS), diagramas UML (clases, contexto, secuencia), historias de usuario y análisis de requerimientos, se ha desarrollado a lo largo de este documento y constituye la base técnica del proyecto.
 ________________________________________
 **Autor**
+
 Kevin Armando Basante Lucano
 
 **Información del Curso**
